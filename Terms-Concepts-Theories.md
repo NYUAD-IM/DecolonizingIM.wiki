@@ -10,7 +10,7 @@ Created by Heather Dewey-Hagborg, last modified by Sarah Bashar Al-Yahya on May 
 
 [Digital Postcolonialism](Digital-Postcolonialism) – development of the main concepts of postcolonial theory in the context of digital technologies by Petar Jandrić and Ana Kuzmanić
 
-[Colonial and Neocolonial world-system](Colonial-and-Neocolonial) – fundamental concepts in understanding the power dynamics and unequal relations between colonies and colonizing nations and how that influences the way society functions
+[Colonial and Neocolonial world-system](Colonial-and-Neocolonial-world‐system) – fundamental concepts in understanding the power dynamics and unequal relations between colonies and colonizing nations and how that influences the way society functions
 
 [The West and The Rest](The-West-and-The-Rest) – a foundational concept to understand how non-Western communities are often viewed by the West, and how this representation/idea of the non-West came to be.
 
