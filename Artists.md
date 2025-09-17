@@ -1,6 +1,6 @@
 [Mindy Seu](Mindy-Seu) – Designer, Educator – archives, art activism, alternative publishing, curation
 
-[Lawrence Abu Hamdan](Lawrence_Abu_Hamdan) - Contemporary artist working at the intersection of sound and politics
+[Lawrence Abu Hamdan](Lawrence-Abu-Hamdan) - Contemporary artist working at the intersection of sound and politics
 
 [Ling Dong Huang](https://wikis.nyu.edu/x/8C15Bw) - artist, researcher- experimental prototypes, installations and performances in museums
 
