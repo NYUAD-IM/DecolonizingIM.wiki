@@ -4,7 +4,7 @@ In-depth discussions of specific texts
 
 [Return to the Postcolony: Specters of Colonialism in Contemporary Art](Return-to-the-Postcolony%3A-Specters-of-Colonialism-in-Contemporary-Art)
 
-[Designing a Feminist Alexa; An experiment in feminist conversation design](Designing-a Feminist-Alexa)
+[Designing a Feminist Alexa; An experiment in feminist conversation design](Designing-a-Feminist-Alexa)
 
 [Ways of being seen: surveillance art and the interpellation of viewing subjects](Ways-of-being-seen%3A-surveillance-art-and-the-interpellation-of-viewing-subjects)
 
