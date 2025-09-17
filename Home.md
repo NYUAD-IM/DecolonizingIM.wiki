@@ -1,3 +1,9 @@
+Archived content from 2022. Many thanks to the [Decolonising Interactive Media team](About) for their work!
+
+
+***
+
+
 Welcome to Decolonising Interactive Media! Learn more [about the project](About) or dive directly into the resources.
 
 [Artists](Artists)
