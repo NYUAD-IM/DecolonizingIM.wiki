@@ -4,13 +4,13 @@ In-depth discussions of specific texts
 
 [Return to the Postcolony: Specters of Colonialism in Contemporary Art](Return-to-the-Postcolony%3A-Specters-of-Colonialism-in-Contemporary-Art)
 
-[Designing a Feminist Alexa; An experiment in feminist conversation design](https://wikis.nyu.edu/pages/viewpage.action?pageId=125379651)
+[Designing a Feminist Alexa; An experiment in feminist conversation design](Designing-a Feminist-Alexa)
 
 [Ways of being seen: surveillance art and the interpellation of viewing subjects](Ways-of-being-seen%3A-surveillance-art-and-the-interpellation-of-viewing-subjects)
 
-[What is Needed for Change? Two Perspectives on Decolonization and the Academy – Ahmed Ansari and Matthew Kiem](https://wikis.nyu.edu/pages/viewpage.action?pageId=125380958)
+[What is Needed for Change? Two Perspectives on Decolonization and the Academy – Ahmed Ansari and Matthew Kiem](What-is-Needed-for-Change)
 
-[The Snake Charmer, Jean-Léon Gérôme](https://wikis.nyu.edu/pages/viewpage.action?pageId=125381048)
+[The Snake Charmer, Jean-Léon Gérôme](The-Snake-Charmer)
 
 [Design Justice: Towards an Intersectional Feminist Framework for Design Theory and Practice – Sasha Costanza-Chock](Design-Justice%3A-Towards-an-Intersectional-Feminist-Framework--for-Design-Theory-and-Practice)
 
