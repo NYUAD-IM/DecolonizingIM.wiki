@@ -8,9 +8,7 @@ Generally, Palestine VR is a valuable example of socially engaged work and the u
 
 Palestine VR: Ramallah tour with Janna Jihad — Part 1
 
-
-
-
+[Watch on YouTube](https://www.youtube.com/watch?v=BhmKhUO1cTg)
 
 
 
