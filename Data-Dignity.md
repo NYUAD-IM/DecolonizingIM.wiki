@@ -1,0 +1,9 @@
+Lanier, Jaron, and E. Glen Weyl. A Blueprint for a Better Digital Society. 2018.
+
+Data Dignity
+
+The term "data dignity" refers to the idea that people take ownership of their data. This means every person is paid for the data they give away and pays for services that require data from others. The idea is that this could "replace the selling of surveillance and persuasion to third parties." Currently, big tech companies like Facebook and Google have such concentrated power that they decide both which content producers get paid and which content is consumed by billions of users. Users of these platforms voluntarily give up their data in "exchange" for the free service of platform use. However, this is an unfair trade-off that concentrates more and more power in the hands of the tech giants, while ignoring the value of the data creators. In the article A Blueprint for a Better Digital Society, Lanier and Glen Weyl argue that data dignity can shift the structure of the internet from being centered around advertisers that use data to manipulate user's needs to being "guided by self defined interests". Data in this case refers to both intentionally and unintentionally generated data, so tweets, Instagram posts, and YouTube videos, as well as GPS data or information from biological sensors, would be included in the definition.
+
+As a practical solution to create data dignity, the authors propose MIDs (Mediators of Individual Data), which are organizations responsible for negotiating data licenses for a group of people.
+
+One criticism of making people pay for services on the Internet is that it excludes the poor. The authors counter that what we see now is the accumulation of wealth for those who are "close to the largest computer resources," and that the free Internet in its current state serves neither the middle class nor the poor. Hence the introduction of data dignity would redistribute power on the Internet.
