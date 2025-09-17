@@ -1,4 +1,4 @@
-[Mindy Seu](Mindy_Seu) – Designer, Educator – archives, art activism, alternative publishing, curation
+[Mindy Seu](Mindy Seu) – Designer, Educator – archives, art activism, alternative publishing, curation
 
 [Lawrence Abu Hamdan](Lawrence_Abu_Hamdan) - Contemporary artist working at the intersection of sound and politics
 
