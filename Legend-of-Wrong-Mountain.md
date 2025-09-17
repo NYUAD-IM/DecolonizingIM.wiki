@@ -1,0 +1,6 @@
+Legend of Wrong Mountain is the world’s first AI-generated Chinese opera. Inspired by a specific form of Chinese opera from the 16th century,[ Kunqu](https://en.wikipedia.org/wiki/Kunqu), the team was able to generate the Legend of Wrong Mountains using machine learning techniques. With Kunqu’s specific modes and patterns, the team found it suitable for neural networks to learn. The team studied the historical scripts to understand musical notations and traditional modes and rules and “tweaked existing algorithms and devised new ones” in order to generate the opera. Paying attention to details, the characters in the opera “were rendered in the style of traditional Chinese woodcut.” The artwork offers the audience an authentic experience of watching kunqu, with the video leading the viewer’s perspective starting from entering a door into the tea house and the world of 16th century China. [1]
+
+[The Legend of Wrong Mountains: video on YouTube](https://www.youtube.com/watch?v=QPdb28h4qjc)
+
+
+[1] Huang et al., (2018). Legend of Wrong Mountain: Full Generation of Traditional Chinese Opera Using Multiple Machine Learning Algorithms. 32nd Conference on Neural Information Processing Systems (NIPS 2018), Montréal, Canada. https://nips2018creativity.github.io/doc/legend_of_wrong_mountain.pdf
