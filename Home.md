@@ -3,7 +3,7 @@ Welcome to Decolonising Interactive Media! Learn more [about the project](About)
 
 [Artists](Artists)
 
-[Terms/Concepts/Theories]()
+[Terms/Concepts/Theories](Terms-Concepts-Theories)
 
 [Annotated Bibliography](Annotated+Bibliography)
 
